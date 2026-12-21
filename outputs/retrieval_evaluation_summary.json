@@ -1,0 +1,17 @@
+{
+  "Sparse BM25": {
+    "Recall@5": 0.95,
+    "MRR@5": 0.8333333333333334,
+    "evaluated_queries": 10
+  },
+  "Dense": {
+    "Recall@5": 0.1,
+    "MRR@5": 0.05,
+    "evaluated_queries": 10
+  },
+  "Hybrid": {
+    "Recall@5": 0.35,
+    "MRR@5": 0.24500000000000002,
+    "evaluated_queries": 10
+  }
+}

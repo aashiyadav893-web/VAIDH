@@ -1,0 +1,20 @@
+[
+    {
+        "document": "controlled_ocr_en_scan.pdf",
+        "language": "en",
+        "method": "ocr",
+        "cer": 0.0,
+        "accuracy_percent": 100.0,
+        "reference_characters": 318,
+        "character_errors": 0
+    },
+    {
+        "document": "controlled_ocr_hi_scan.pdf",
+        "language": "hi",
+        "method": "ocr",
+        "cer": 0.013,
+        "accuracy_percent": 98.7,
+        "reference_characters": 307,
+        "character_errors": 4
+    }
+]

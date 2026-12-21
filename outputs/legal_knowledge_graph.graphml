@@ -1,0 +1,629 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d3" for="edge" attr.name="evidence" attr.type="string" />
+  <key id="d2" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d1" for="node" attr.name="title" attr.type="string" />
+  <key id="d0" for="node" attr.name="node_type" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="sc-a2ed0c333c005b26">
+      <data key="d0">judgment</data>
+      <data key="d1">M/S. Kailash Nath Associates vs Delhi Development Authority &amp; Anr</data>
+    </node>
+    <node id="sc-ab2a746e4d3deaf9">
+      <data key="d0">judgment</data>
+      <data key="d1">National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd</data>
+    </node>
+    <node id="sc-abaf0e20b5b849c1">
+      <data key="d0">judgment</data>
+      <data key="d1">Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.</data>
+    </node>
+    <node id="sc-b054af6aaabcea54">
+      <data key="d0">judgment</data>
+      <data key="d1">Pushpendra Kumar Sinha vs The State Of Jharkhand</data>
+    </node>
+    <node id="sc-b9f78b3e9a415367">
+      <data key="d0">judgment</data>
+      <data key="d1">Jai Dev Gupta vs State Of Himachal Pradesh &amp; Anr</data>
+    </node>
+    <node id="sc-d23901aaee6e01cd">
+      <data key="d0">judgment</data>
+      <data key="d1">M/S. C.S. Company &amp; Ors vs Kerala State Electricity Board</data>
+    </node>
+    <node id="sc-d49d61fc4803b680">
+      <data key="d0">judgment</data>
+      <data key="d1">Chairman &amp; M.D., N.T.P.C. Ltd vs M/S. Reshmi Constructions, Builders &amp; ...</data>
+    </node>
+    <node id="sc-d5bf9a61399ba918">
+      <data key="d0">judgment</data>
+      <data key="d1">Seth Balgopal Das vs The State Of U.P. &amp; Ors</data>
+    </node>
+    <node id="sc-e29c5c3c6a6d49ea">
+      <data key="d0">judgment</data>
+      <data key="d1">Union Of India &amp; Ors vs Sterlite Industries (India) Ltd &amp; Anr</data>
+    </node>
+    <node id="sc-f28f8bd84b889bdf">
+      <data key="d0">judgment</data>
+      <data key="d1">State Of Uttar Pradesh &amp; Anr vs Anand Swarup</data>
+    </node>
+    <node id="sc-f779aac6b4d00d4a">
+      <data key="d0">judgment</data>
+      <data key="d1">Khardah Company Ltd vs Raymon &amp; Co. (India) Private, Ltd</data>
+    </node>
+    <node id="statute-arbitration-extract">
+      <data key="d0">statutory_extract</data>
+      <data key="d1">Arbitration and Conciliation Act, 1996 - supplied pages 9-10</data>
+    </node>
+    <node id="statute-contract-extract">
+      <data key="d0">statutory_extract</data>
+      <data key="d1">Indian Contract Act, 1872 - supplied pages 29-32</data>
+    </node>
+    <node id="statute-limitation-extract">
+      <data key="d0">statutory_extract</data>
+      <data key="d1">Limitation Act, 1963 - supplied page 10</data>
+    </node>
+    <node id="sc-a2ed0c333c005b26_article_14">
+      <data key="d0">legal_section</data>
+      <data key="d1">Article 14</data>
+    </node>
+    <node id="sc-a2ed0c333c005b26_article_226">
+      <data key="d0">legal_section</data>
+      <data key="d1">Article 226</data>
+    </node>
+    <node id="sc-a2ed0c333c005b26_section_20">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 20</data>
+    </node>
+    <node id="sc-a2ed0c333c005b26_section_63">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 63</data>
+    </node>
+    <node id="sc-a2ed0c333c005b26_section_62">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 62</data>
+    </node>
+    <node id="sc-a2ed0c333c005b26_article_54">
+      <data key="d0">legal_section</data>
+      <data key="d1">Article 54</data>
+    </node>
+    <node id="sc-a2ed0c333c005b26_article_113">
+      <data key="d0">legal_section</data>
+      <data key="d1">Article 113</data>
+    </node>
+    <node id="sc-a2ed0c333c005b26_article_12">
+      <data key="d0">legal_section</data>
+      <data key="d1">Article 12</data>
+    </node>
+    <node id="sc-a2ed0c333c005b26_section_74">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 74</data>
+    </node>
+    <node id="sc-a2ed0c333c005b26_section_73">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 73</data>
+    </node>
+    <node id="sc-ab2a746e4d3deaf9_section_11">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 11</data>
+    </node>
+    <node id="sc-ab2a746e4d3deaf9_section_16">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 16</data>
+    </node>
+    <node id="sc-ab2a746e4d3deaf9_section_7">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 7</data>
+    </node>
+    <node id="sc-ab2a746e4d3deaf9_section_8">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 8</data>
+    </node>
+    <node id="sc-ab2a746e4d3deaf9_section_20">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 20</data>
+    </node>
+    <node id="sc-abaf0e20b5b849c1_section_11">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 11</data>
+    </node>
+    <node id="sc-abaf0e20b5b849c1_section_43">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 43</data>
+    </node>
+    <node id="sc-abaf0e20b5b849c1_article_137">
+      <data key="d0">legal_section</data>
+      <data key="d1">Article 137</data>
+    </node>
+    <node id="sc-abaf0e20b5b849c1_section_8">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 8</data>
+    </node>
+    <node id="sc-abaf0e20b5b849c1_section_9">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 9</data>
+    </node>
+    <node id="sc-abaf0e20b5b849c1_section_13">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 13</data>
+    </node>
+    <node id="sc-abaf0e20b5b849c1_section_12">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 12</data>
+    </node>
+    <node id="sc-abaf0e20b5b849c1_section_16">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 16</data>
+    </node>
+    <node id="sc-abaf0e20b5b849c1_section_34">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 34</data>
+    </node>
+    <node id="sc-abaf0e20b5b849c1_section_29a">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 29A</data>
+    </node>
+    <node id="sc-abaf0e20b5b849c1_section_37">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 37</data>
+    </node>
+    <node id="sc-abaf0e20b5b849c1_section_14">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 14</data>
+    </node>
+    <node id="sc-abaf0e20b5b849c1_section_29">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 29</data>
+    </node>
+    <node id="sc-abaf0e20b5b849c1_section_21">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 21</data>
+    </node>
+    <node id="sc-abaf0e20b5b849c1_section_20">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 20</data>
+    </node>
+    <node id="sc-abaf0e20b5b849c1_section_5">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 5</data>
+    </node>
+    <node id="sc-abaf0e20b5b849c1_section_7">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 7</data>
+    </node>
+    <node id="sc-abaf0e20b5b849c1_section_1">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 1</data>
+    </node>
+    <node id="sc-abaf0e20b5b849c1_section_4">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 4</data>
+    </node>
+    <node id="sc-abaf0e20b5b849c1_section_15">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 15</data>
+    </node>
+    <node id="sc-abaf0e20b5b849c1_section_3">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 3</data>
+    </node>
+    <node id="sc-abaf0e20b5b849c1_article_11">
+      <data key="d0">legal_section</data>
+      <data key="d1">Article 11</data>
+    </node>
+    <node id="sc-abaf0e20b5b849c1_article_55">
+      <data key="d0">legal_section</data>
+      <data key="d1">Article 55</data>
+    </node>
+    <node id="sc-b054af6aaabcea54_section_239">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 239</data>
+    </node>
+    <node id="sc-b054af6aaabcea54_section_13">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 13</data>
+    </node>
+    <node id="sc-b9f78b3e9a415367_section_21">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 21</data>
+    </node>
+    <node id="sc-d49d61fc4803b680_section_20">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 20</data>
+    </node>
+    <node id="sc-d49d61fc4803b680_article_136">
+      <data key="d0">legal_section</data>
+      <data key="d1">Article 136</data>
+    </node>
+    <node id="sc-d5bf9a61399ba918_article_226">
+      <data key="d0">legal_section</data>
+      <data key="d1">Article 226</data>
+    </node>
+    <node id="sc-d5bf9a61399ba918_section_3">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 3</data>
+    </node>
+    <node id="sc-d5bf9a61399ba918_section_7f">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 7F</data>
+    </node>
+    <node id="sc-d5bf9a61399ba918_section_12">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 12</data>
+    </node>
+    <node id="sc-d5bf9a61399ba918_article_136">
+      <data key="d0">legal_section</data>
+      <data key="d1">Article 136</data>
+    </node>
+    <node id="sc-d5bf9a61399ba918_section_17">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 17</data>
+    </node>
+    <node id="sc-f28f8bd84b889bdf_section_3">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 3</data>
+    </node>
+    <node id="sc-f28f8bd84b889bdf_section_12">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 12</data>
+    </node>
+    <node id="sc-f28f8bd84b889bdf_section_80">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 80</data>
+    </node>
+    <node id="sc-f28f8bd84b889bdf_section_2">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 2</data>
+    </node>
+    <node id="sc-f28f8bd84b889bdf_section_15">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 15</data>
+    </node>
+    <node id="sc-f28f8bd84b889bdf_section_14">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 14</data>
+    </node>
+    <node id="sc-f28f8bd84b889bdf_section_16">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 16</data>
+    </node>
+    <node id="sc-f28f8bd84b889bdf_section_4">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 4</data>
+    </node>
+    <node id="sc-f28f8bd84b889bdf_section_6">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 6</data>
+    </node>
+    <node id="sc-f28f8bd84b889bdf_section_15a">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 15A</data>
+    </node>
+    <node id="sc-f779aac6b4d00d4a_section_2">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 2</data>
+    </node>
+    <node id="sc-f779aac6b4d00d4a_section_15">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 15</data>
+    </node>
+    <node id="sc-f779aac6b4d00d4a_section_18">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 18</data>
+    </node>
+    <node id="sc-f779aac6b4d00d4a_section_16">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 16</data>
+    </node>
+    <node id="sc-f779aac6b4d00d4a_section_17">
+      <data key="d0">legal_section</data>
+      <data key="d1">Section 17</data>
+    </node>
+    <edge source="sc-a2ed0c333c005b26" target="sc-a2ed0c333c005b26_article_14">
+      <data key="d2">mentions</data>
+      <data key="d3">It is clear, therefore, that [Article 14] would apply in the field of contract in this case and the finding of the Division Bench on this aspect is hereby reversed.</data>
+    </edge>
+    <edge source="sc-a2ed0c333c005b26" target="sc-a2ed0c333c005b26_article_226">
+      <data key="d2">mentions</data>
+      <data key="d3">While considering such argument, this Court held that when an authority has to perform a public function or a public duty, if there is a failure a writ petition under Article 226 of the Constitution is maintainable.</data>
+    </edge>
+    <edge source="sc-a2ed0c333c005b26" target="sc-a2ed0c333c005b26_section_20">
+      <data key="d2">mentions</data>
+      <data key="d3">Sharan argued that since the Central Government ultimately found that this was not a Nazul land, the letter was obviously based on a mistake of fact and would be void under Section 20 of the Contract Act.</data>
+    </edge>
+    <edge source="sc-a2ed0c333c005b26" target="sc-a2ed0c333c005b26_section_63">
+      <data key="d2">mentions</data>
+      <data key="d3">Section 63 of the Contract Act, 1872 provides that every promisee may extend time for the performance of the contract.</data>
+    </edge>
+    <edge source="sc-a2ed0c333c005b26" target="sc-a2ed0c333c005b26_section_62">
+      <data key="d2">mentions</data>
+      <data key="d3">Under Section 63, unlike Section 62, a promisee can act unilaterally and may (i) dispense with wholly or in part, or (ii) remit wholly or in part, the performance of the promise made to him, or (iii) may extend the time for such performance, or (iv) may accept instead of it any satisfaction which he thinks fit.</data>
+    </edge>
+    <edge source="sc-a2ed0c333c005b26" target="sc-a2ed0c333c005b26_article_54">
+      <data key="d2">mentions</data>
+      <data key="d3">What was originally covered by the first part of Article 54, now fell within the purview of the second part of the article.</data>
+    </edge>
+    <edge source="sc-a2ed0c333c005b26" target="sc-a2ed0c333c005b26_article_113">
+      <data key="d2">mentions</data>
+      <data key="d3">[AIR 1953 Trav Co 161] was a similar instance where the contract when initially made had a date fixed for the performance of the contract but the Court was of the view that "in the events that happened in this case, the agreement in question though started with fixation of a period for the completion of the transaction became one without such period on account of the peculiar facts and circumstances already explained and the contract, therefore, became one in which no time was fixed for its performance" and held that what was originally covered by the first part of Article 113 of the Limitation Act, 1908 would fall under the second part of the said article because of the supervening circumstances of the case.</data>
+    </edge>
+    <edge source="sc-a2ed0c333c005b26" target="sc-a2ed0c333c005b26_article_12">
+      <data key="d2">mentions</data>
+      <data key="d3">[(2001) 1 SCC 298: 2001 SCC (L&amp;S) 227] against whom the writ petition was filed was not a State or an instrumentality of a State as contemplated under Article 12 of the Constitution, hence, in the normal course, no writ could have been issued against the said industry.</data>
+    </edge>
+    <edge source="sc-a2ed0c333c005b26" target="sc-a2ed0c333c005b26_section_74">
+      <data key="d2">mentions</data>
+      <data key="d3">Where, however, forfeiture takes place under the terms and conditions of a public auction before agreement is reached, Section 74 would have no application.</data>
+    </edge>
+    <edge source="sc-a2ed0c333c005b26" target="sc-a2ed0c333c005b26_section_73">
+      <data key="d2">mentions</data>
+      <data key="d3">Reasonable compensation will be fixed on well known principles that are applicable to the law of contract, which are to be found inter alia in Section 73 of the Contract Act.</data>
+    </edge>
+    <edge source="sc-ab2a746e4d3deaf9" target="sc-ab2a746e4d3deaf9_section_11">
+      <data key="d2">mentions</data>
+      <data key="d3">The Chief Justice/his designate exercising jurisdiction under section 11 of the Act will consider whether there was really accord and satisfaction or discharge of contract by performance.</data>
+    </edge>
+    <edge source="sc-ab2a746e4d3deaf9" target="sc-ab2a746e4d3deaf9_section_16">
+      <data key="d2">mentions</data>
+      <data key="d3">That is the position arising out of Section 11(7) of the Act read with Section 16 thereof.</data>
+    </edge>
+    <edge source="sc-ab2a746e4d3deaf9" target="sc-ab2a746e4d3deaf9_section_7">
+      <data key="d2">mentions</data>
+      <data key="d3">- 2005 (8) SCC 618, a seven Judge Bench of this Court considered the scope of section 11 of the Act and held that the scheme of section 11 of the Act required the Chief Justice or his designate to decide whether there is an arbitration
+
+agreement in terms of Section 7 of the Act before exercising his power under Section 11(6) of the Act and its implications.</data>
+    </edge>
+    <edge source="sc-ab2a746e4d3deaf9" target="sc-ab2a746e4d3deaf9_section_8">
+      <data key="d2">mentions</data>
+      <data key="d3">This can happen when the parties have gone to the arbitral tribunal without recourse to Section 8 or 11 of the Act.</data>
+    </edge>
+    <edge source="sc-ab2a746e4d3deaf9" target="sc-ab2a746e4d3deaf9_section_20">
+      <data key="d2">mentions</data>
+      <data key="d3">- 1988 (3) SCC 76, this Court observed: "In order to be entitled to ask for a reference under section 20 of the Act, there must be an entitlement to money and a difference or dispute in respect of the same.</data>
+    </edge>
+    <edge source="sc-abaf0e20b5b849c1" target="sc-abaf0e20b5b849c1_section_11">
+      <data key="d2">mentions</data>
+      <data key="d3">The application filed under Section 11 by the Respondent before the High Court is consequently dismissed.</data>
+    </edge>
+    <edge source="sc-abaf0e20b5b849c1" target="sc-abaf0e20b5b849c1_section_43">
+      <data key="d2">mentions</data>
+      <data key="d3">Section 43(1) of the Arbitration Act states that the Limitation Act, 1963 shall apply to arbitrations as it applies to court proceedings.</data>
+    </edge>
+    <edge source="sc-abaf0e20b5b849c1" target="sc-abaf0e20b5b849c1_article_137">
+      <data key="d2">mentions</data>
+      <data key="d3">Conclusion Accordingly, we hold that: (i) The period of limitation for filing an application under Section 11 would be governed by Article 137 of the [First Schedule of the Limitation Act, 1963].</data>
+    </edge>
+    <edge source="sc-abaf0e20b5b849c1" target="sc-abaf0e20b5b849c1_section_8">
+      <data key="d2">mentions</data>
+      <data key="d3">Rarely as a demurrer the court may interfere at Section 8 or 11 stage when it is manifestly and ex facie certain that the arbitration agreement is non-existent, invalid or the disputes are non-arbitrable, though the nature and facet of non-arbitrability would, to some extent, determine the level and nature of judicial scrutiny.</data>
+    </edge>
+    <edge source="sc-abaf0e20b5b849c1" target="sc-abaf0e20b5b849c1_section_9">
+      <data key="d2">mentions</data>
+      <data key="d3">Section 9 of the Limitation Act makes it clear that: “where once the time has begun to run, no subsequent disability or inability to institute a suit or make an application stops it.</data>
+    </edge>
+    <edge source="sc-abaf0e20b5b849c1" target="sc-abaf0e20b5b849c1_section_13">
+      <data key="d2">mentions</data>
+      <data key="d3">— In the exercise of the powers conferred by sub-section (2) of section 1 of the Arbitration and Conciliation (Amendment) Act, 2019 (33 of 2019), the Central Government hereby appoints the 30th August, 2019 as the date on which the provisions of the following sections of the said Act shall come into force:—
+
+(1) section 1;
+
+(2) section 4 to section 9 [both inclusive];
+
+(3) section 11 to section 13 [both inclusive];
+
+(4) section 15.</data>
+    </edge>
+    <edge source="sc-abaf0e20b5b849c1" target="sc-abaf0e20b5b849c1_section_12">
+      <data key="d2">mentions</data>
+      <data key="d3">The amendment to sub-section (8) of Section 11 by the 2019 Amendment [which is also yet to be notified], provides that the arbitral institution will be empowered to: (a) seek a disclosure in writing from the prospective arbitrator in terms of sub-section (1) of Section 12, to secure the appointment of an independent and impartial arbitrator; and (b) ensure that the arbitrator has the qualifications required by the arbitration agreement.</data>
+    </edge>
+    <edge source="sc-abaf0e20b5b849c1" target="sc-abaf0e20b5b849c1_section_16">
+      <data key="d2">mentions</data>
+      <data key="d3">All other preliminary or threshold issues are left to be decided by the arbitrator under Section 16, which enshrines the kompetenzkomptenz principle.</data>
+    </edge>
+    <edge source="sc-abaf0e20b5b849c1" target="sc-abaf0e20b5b849c1_section_34">
+      <data key="d2">mentions</data>
+      <data key="d3">Some of these provisions have been held to be mandatory, such as Sections 8 and 34(3); while others like Section 34(6) have been held to be directory2.</data>
+    </edge>
+    <edge source="sc-abaf0e20b5b849c1" target="sc-abaf0e20b5b849c1_section_29a">
+      <data key="d2">mentions</data>
+      <data key="d3">Section 29A mandates that the arbitral tribunal will conclude the proceedings within a period of 18 months.</data>
+    </edge>
+    <edge source="sc-abaf0e20b5b849c1" target="sc-abaf0e20b5b849c1_section_37">
+      <data key="d2">mentions</data>
+      <data key="d3">Section 37(3) of the Act provides that for the purpose of the Limitation Act, an arbitration is deemed to have been commenced when one party to the arbitration agreement serves on the other party thereto, a notice requiring the appointment of an arbitrator.</data>
+    </edge>
+    <edge source="sc-abaf0e20b5b849c1" target="sc-abaf0e20b5b849c1_section_14">
+      <data key="d2">mentions</data>
+      <data key="d3">Section 14 further provides that the Commercial Appellate Court or Commercial Appellate Division shall endeavour to decide the appeals within a period of 6 months’ from the date of filing of such appeal.</data>
+    </edge>
+    <edge source="sc-abaf0e20b5b849c1" target="sc-abaf0e20b5b849c1_section_29">
+      <data key="d2">mentions</data>
+      <data key="d3">The contention of the appellant ignores and overlooks Section 29(2) of the Limitation Act and Section 43(1) of the AC Act.</data>
+    </edge>
+    <edge source="sc-abaf0e20b5b849c1" target="sc-abaf0e20b5b849c1_section_21">
+      <data key="d2">mentions</data>
+      <data key="d3">21 Section 21 of the Arbitration and Conciliation Act, 1996.</data>
+    </edge>
+    <edge source="sc-abaf0e20b5b849c1" target="sc-abaf0e20b5b849c1_section_20">
+      <data key="d2">mentions</data>
+      <data key="d3">Section 20 of that Act enabled the court to compel the parties to produce the arbitration agreement and then to appoint an arbitrator for adjudicating on the disputes.</data>
+    </edge>
+    <edge source="sc-abaf0e20b5b849c1" target="sc-abaf0e20b5b849c1_section_5">
+      <data key="d2">mentions</data>
+      <data key="d3">In my view, since Article 137 of the Schedule to the Limitation Act, 1963 would apply to the arbitration application under Section 11(6) of the Arbitration Act, Section 5 of the Limitation Act, 1963 would also apply to the arbitration application filed under Section 11(6) of Arbitration Act
+
+46.</data>
+    </edge>
+    <edge source="sc-abaf0e20b5b849c1" target="sc-abaf0e20b5b849c1_section_7">
+      <data key="d2">mentions</data>
+      <data key="d3">decide whether there is an arbitration agreement in terms of Section 7, before exercising the default power for making the appointment of the arbitrator.</data>
+    </edge>
+    <edge source="sc-abaf0e20b5b849c1" target="sc-abaf0e20b5b849c1_section_1">
+      <data key="d2">mentions</data>
+      <data key="d3">— In the exercise of the powers conferred by sub-section (2) of section 1 of the Arbitration and Conciliation (Amendment) Act, 2019 (33 of 2019), the Central Government hereby appoints the 30th August, 2019 as the date on which the provisions of the following sections of the said Act shall come into force:—
+
+(1) section 1;
+
+(2) section 4 to section 9 [both inclusive];
+
+(3) section 11 to section 13 [both inclusive];
+
+(4) section 15.</data>
+    </edge>
+    <edge source="sc-abaf0e20b5b849c1" target="sc-abaf0e20b5b849c1_section_4">
+      <data key="d2">mentions</data>
+      <data key="d3">— In the exercise of the powers conferred by sub-section (2) of section 1 of the Arbitration and Conciliation (Amendment) Act, 2019 (33 of 2019), the Central Government hereby appoints the 30th August, 2019 as the date on which the provisions of the following sections of the said Act shall come into force:—
+
+(1) section 1;
+
+(2) section 4 to section 9 [both inclusive];
+
+(3) section 11 to section 13 [both inclusive];
+
+(4) section 15.</data>
+    </edge>
+    <edge source="sc-abaf0e20b5b849c1" target="sc-abaf0e20b5b849c1_section_15">
+      <data key="d2">mentions</data>
+      <data key="d3">— In the exercise of the powers conferred by sub-section (2) of section 1 of the Arbitration and Conciliation (Amendment) Act, 2019 (33 of 2019), the Central Government hereby appoints the 30th August, 2019 as the date on which the provisions of the following sections of the said Act shall come into force:—
+
+(1) section 1;
+
+(2) section 4 to section 9 [both inclusive];
+
+(3) section 11 to section 13 [both inclusive];
+
+(4) section 15.</data>
+    </edge>
+    <edge source="sc-abaf0e20b5b849c1" target="sc-abaf0e20b5b849c1_section_3">
+      <data key="d2">mentions</data>
+      <data key="d3">The amendment to Section 11 in the 2019 Amendment Act finds place in Section 3 of the 2019 Amendment Act, which reads as: “ 3.</data>
+    </edge>
+    <edge source="sc-abaf0e20b5b849c1" target="sc-abaf0e20b5b849c1_article_11">
+      <data key="d2">mentions</data>
+      <data key="d3">has elaborated upon the object and purposes and history of the amendment to Section 11, with reference to sub-section (6-A) to elucidate that the section, as originally enacted, was facsimile with Article 11 of the Uncitral Model of law of arbitration on which the Arbitration Act was drafted and enacted.</data>
+    </edge>
+    <edge source="sc-abaf0e20b5b849c1" target="sc-abaf0e20b5b849c1_article_55">
+      <data key="d2">mentions</data>
+      <data key="d3">The Respondent has not stated any event which would extend the period of limitation, which commenced as per Article 55 of the Schedule of the Limitation Act (which provides the limitation for cases pertaining to breach of contract) immediately after the rejection of the Final Bill by making deductions.</data>
+    </edge>
+    <edge source="sc-b054af6aaabcea54" target="sc-b054af6aaabcea54_section_239">
+      <data key="d2">mentions</data>
+      <data key="d3">Thereafter, the Appellant moved a discharge petition under Section 239 of the Cr.</data>
+    </edge>
+    <edge source="sc-b054af6aaabcea54" target="sc-b054af6aaabcea54_section_13">
+      <data key="d2">mentions</data>
+      <data key="d3">2010, made a request to the Director General of Vigilance Bureau (“DGP”) to lodge an FIR against the Appellant and others for offences punishable under Sections 109, 409, 420, 467, 471, 477A and 120B of IPC and Section 13(1)(c) and 13(1)(d) read with 13(2) of PC Act.</data>
+    </edge>
+    <edge source="sc-b9f78b3e9a415367" target="sc-b9f78b3e9a415367_section_21">
+      <data key="d2">mentions</data>
+      <data key="d3">At the same time we do not think that the Tribunal was right in invoking section 21 of the Administrative Tribunals Act for restricting the difference by backwages by one year.</data>
+    </edge>
+    <edge source="sc-d49d61fc4803b680" target="sc-d49d61fc4803b680_section_20">
+      <data key="d2">mentions</data>
+      <data key="d3">(ix) The finding of the High Court that a prima facie in the sense that there are triable issues before the Arbitrator so as to invoke the provisions of Section 20 of the Arbitration Act, 1940 cannot be said to be perverse or unreasonable so as to warrant interference in exercise of extraordinary jurisdiction under Article 136 of the Constitution of India.</data>
+    </edge>
+    <edge source="sc-d49d61fc4803b680" target="sc-d49d61fc4803b680_article_136">
+      <data key="d2">mentions</data>
+      <data key="d3">(ix) The finding of the High Court that a prima facie in the sense that there are triable issues before the Arbitrator so as to invoke the provisions of Section 20 of the Arbitration Act, 1940 cannot be said to be perverse or unreasonable so as to warrant interference in exercise of extraordinary jurisdiction under Article 136 of the Constitution of India.</data>
+    </edge>
+    <edge source="sc-d5bf9a61399ba918" target="sc-d5bf9a61399ba918_article_226">
+      <data key="d2">mentions</data>
+      <data key="d3">The appellant tenant then approached the Allahabad High Court with a petition under Article 226 of the Constitution.</data>
+    </edge>
+    <edge source="sc-d5bf9a61399ba918" target="sc-d5bf9a61399ba918_section_3">
+      <data key="d2">mentions</data>
+      <data key="d3">In Pasricha's case (supra), the Division Bench had gone to the extent of holding that some communication made by the Commissioner in 1946 to the District Magistrate of Dehradun, even a copy of which was not placed before the Court, could be shown by means of an affidavit of a party, to have been both established and to be enough to confer an authority on an Additional District Magistrate of Dehradun to receive applications on behalf of the Commissioner under the provisions of Section 3(2) of the Act which were introduced after 1946 according to the statement of facts in Pasricha's case (supra) itself.</data>
+    </edge>
+    <edge source="sc-d5bf9a61399ba918" target="sc-d5bf9a61399ba918_section_7f">
+      <data key="d2">mentions</data>
+      <data key="d3">" The State Government also rejected the revision application of the appellant tenant, filed under section 7F of the Act, against the Commissioner's order.</data>
+    </edge>
+    <edge source="sc-d5bf9a61399ba918" target="sc-d5bf9a61399ba918_section_12">
+      <data key="d2">mentions</data>
+      <data key="d3">The petition was rejected by a learned Judge on 21st October, 1972, on two grounds: firstly, under Section 3(2) of the Act; and, secondly, that the time spent on obtaining the certified copy of the order of the District Magistrate could not be excluded under Section 12(2) of the Limitation Act of 1963.</data>
+    </edge>
+    <edge source="sc-d5bf9a61399ba918" target="sc-d5bf9a61399ba918_article_136">
+      <data key="d2">mentions</data>
+      <data key="d3">This Court, however, granted special leave to appeal under Article 136 of the Constitution on 20th July, 1975.</data>
+    </edge>
+    <edge source="sc-d5bf9a61399ba918" target="sc-d5bf9a61399ba918_section_17">
+      <data key="d2">mentions</data>
+      <data key="d3">under the provisions of Section 17 of the Act which authorises the Govt.</data>
+    </edge>
+    <edge source="sc-f28f8bd84b889bdf" target="sc-f28f8bd84b889bdf_section_3">
+      <data key="d2">mentions</data>
+      <data key="d3">36" and notified the plaintiffthat be 'shall be deemed to be in unauthorised occupation of the Government premises under section 3 of the U.</data>
+    </edge>
+    <edge source="sc-f28f8bd84b889bdf" target="sc-f28f8bd84b889bdf_section_12">
+      <data key="d2">mentions</data>
+      <data key="d3">So even though the respondent has occupied the premises before the commencement of the Act, it will be open to the Government to pursue the remedy provided for in section 12 provided the premises are "Government premises".</data>
+    </edge>
+    <edge source="sc-f28f8bd84b889bdf" target="sc-f28f8bd84b889bdf_section_80">
+      <data key="d2">mentions</data>
+      <data key="d3">After serving a notice under section 80 of the Civil Procedure Code on April 13, 1956, the present suit was instituted by the plaintiff in the Court of the Munsif, Ghazibad.</data>
+    </edge>
+    <edge source="sc-f28f8bd84b889bdf" target="sc-f28f8bd84b889bdf_section_2">
+      <data key="d2">mentions</data>
+      <data key="d3">On the materials on record it is not possible to say that the premises in suit were requisitioned property and 'Government premises' within the meaning of section 2(c) of the Act.</data>
+    </edge>
+    <edge source="sc-f28f8bd84b889bdf" target="sc-f28f8bd84b889bdf_section_15">
+      <data key="d2">mentions</data>
+      <data key="d3">" Since, according to the High Court- the plaintiff came into possession by virtue of an allotment order before the date of the passing of the Act, the State action under the Act was invalid and section 15 was no bar to the suit.</data>
+    </edge>
+    <edge source="sc-f28f8bd84b889bdf" target="sc-f28f8bd84b889bdf_section_14">
+      <data key="d2">mentions</data>
+      <data key="d3">Under section 14 of the Act "except as otherwise provided in this Act or in any other law, no order made in exercise of 'any conferred by or under this Act shall be called in question in any Court".</data>
+    </edge>
+    <edge source="sc-f28f8bd84b889bdf" target="sc-f28f8bd84b889bdf_section_16">
+      <data key="d2">mentions</data>
+      <data key="d3">By section 16 "the provisions of this Act shall have effect notwithstanding anything contained in any other law or in any instrument having effect by virtue of any other law.</data>
+    </edge>
+    <edge source="sc-f28f8bd84b889bdf" target="sc-f28f8bd84b889bdf_section_4">
+      <data key="d2">mentions</data>
+      <data key="d3">Section 4 provides that where an arrears of rent "is payable" by any person "for occupation of government premises", the competent authority may, "at any time after 30 days from the date on which rent accrued due, serve upon the persons liable a notice of demand for the amount due".</data>
+    </edge>
+    <edge source="sc-f28f8bd84b889bdf" target="sc-f28f8bd84b889bdf_section_6">
+      <data key="d2">mentions</data>
+      <data key="d3">Section 6 provides that if the said amount is not paid to the competent authority within 30 days from the date of service of the notice of demand or such extended period as the competent authority may allow, the arrears shall be recoverable as arrears of land revenue.</data>
+    </edge>
+    <edge source="sc-f28f8bd84b889bdf" target="sc-f28f8bd84b889bdf_section_15a">
+      <data key="d2">mentions</data>
+      <data key="d3">Act is ultra vires or invalid on any score and also note in passing that the Act has been amended in 1970 by insertion of a new section 15A (U.</data>
+    </edge>
+    <edge source="sc-f779aac6b4d00d4a" target="sc-f779aac6b4d00d4a_section_2">
+      <data key="d2">mentions</data>
+      <data key="d3">Section 2(f) defines 'nontransferrable specific delivery contract' as meaning "a specific delivery contract the rights or liabilities under which or under any delivery order, railway receipt, bill of lading, warehouse receipt or any other document of title relating thereto are not transferable" and finally s.</data>
+    </edge>
+    <edge source="sc-f779aac6b4d00d4a" target="sc-f779aac6b4d00d4a_section_15">
+      <data key="d2">mentions</data>
+      <data key="d3">(3)Where a notification has been issued under subsection (1), the provisions of section 16 shall, in the absence of anything to the contrary in the notification, apply to all forward contracts for the sale or purchase of any goods specified in the notification entered into on or before the date of the notification and remaining to be performed after the said date as they apply to all forward contracts for the sale or purchase of any goods specified in the notification under section 15.</data>
+    </edge>
+    <edge source="sc-f779aac6b4d00d4a" target="sc-f779aac6b4d00d4a_section_18">
+      <data key="d2">mentions</data>
+      <data key="d3">' Section 18(1) exempts from the operation of the Act "non-transferable specific delivery contracts'.</data>
+    </edge>
+    <edge source="sc-f779aac6b4d00d4a" target="sc-f779aac6b4d00d4a_section_16">
+      <data key="d2">mentions</data>
+      <data key="d3">(3)Where a notification has been issued under subsection (1), the provisions of section 16 shall, in the absence of anything to the contrary in the notification, apply to all forward contracts for the sale or purchase of any goods specified in the notification entered into on or before the date of the notification and remaining to be performed after the said date as they apply to all forward contracts for the sale or purchase of any goods specified in the notification under section 15.</data>
+    </edge>
+    <edge source="sc-f779aac6b4d00d4a" target="sc-f779aac6b4d00d4a_section_17">
+      <data key="d2">mentions</data>
+      <data key="d3">2(24) Jute/53-In exercise of the powers conferred by section 17 of the Forward Contracts (Regulation) Act, 1952 (LXXIV of 1952), the Central Government hereby declares that no person shall enter into any forward contract other than a nontransferable specific delivery contract for the sale or purchase of raw jute in any form, except to the extent and in the manner specified below, that is to say:
+
+(1)all forward contracts, other than nontransferable specific delivery contracts for the sale or purchase of raw jute entered into before the date of this notification and repaining to be Performed after the said date shall be deemed to be closed out at the rate prevailing at the time at which the Forward Market closed on the said date:
+
+(2)all differences arising out of any contracts so deemed to be closed out shall be payable on the basis of the rate specified in clause (1) of this notification and the seller shall not be bound to give and the buyer shall not be bound to take delivery of raw jute.</data>
+    </edge>
+    <edge source="sc-a2ed0c333c005b26_section_74" target="statute-contract-extract">
+      <data key="d2">belongs_to</data>
+      <data key="d3">74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has 
+been broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the 
+contract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, 
+whether or not actual damage or loss is proved to have been caused thereby, to receive from the party who 
+has broken the contract reasonable compensation not exceeding the amount so named or, as the case may 
+be, the penalty stipulated for. 
+Explanation.—A stipulation for increased interest from the date of default may be a stipulation by 
+way of penalty.] 
+Exception.—When any pe</data>
+    </edge>
+  </graph>
+</graphml>

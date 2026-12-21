@@ -1,0 +1,26 @@
+[
+    {
+        "document_id": "client_a-8a8354cf5f82",
+        "client_id": "client_a",
+        "filename": "response_v1.pdf",
+        "version": 1,
+        "is_current": false,
+        "hash": "8a8354cf5f82b2c6b5f59548609221e725e9046acfb9c548b19836cb289c81f5"
+    },
+    {
+        "document_id": "client_a-a4abdfb3a28f",
+        "client_id": "client_a",
+        "filename": "response_v2.pdf",
+        "supersedes": "client_a-8a8354cf5f82",
+        "is_current": true,
+        "version": 2,
+        "hash": "a4abdfb3a28f40dd441ed14263168b3a2fb56f39fe1cea1ce2ea2cf7f15fb9b6"
+    },
+    {
+        "document_id": "client_b-abbce187b55a",
+        "client_id": "client_b",
+        "filename": "private_note.pdf",
+        "version": 1,
+        "hash": "abbce187b55a5c5d66c88e0bf093d7e254aa4043430eed3cb5c8ab897c598d5d"
+    }
+]

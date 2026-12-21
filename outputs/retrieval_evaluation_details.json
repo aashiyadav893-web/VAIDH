@@ -1,0 +1,524 @@
+[
+  {
+    "method": "Sparse BM25",
+    "query_id": "Q01",
+    "question": "What limit does Section 74 place on compensation for a contractual penalty?",
+    "filters": {
+      "court": "Supreme Court of India",
+      "decision_date_to": "2005-12-31"
+    },
+    "recall_at_5": 1.0,
+    "mrr_at_5": 0.5,
+    "retrieved_document_ids": [
+      "sc-2438a5933b0f5db1",
+      "sc-796c056cd27c4167",
+      "sc-26aa2adfaf277f30",
+      "sc-7e4e483983b04ca5",
+      "sc-8fcec41b4f558d04"
+    ]
+  },
+  {
+    "method": "Sparse BM25",
+    "query_id": "Q02",
+    "question": "When loss from a broken supply contract can be calculated, what evidence must the party claiming compensation provide?",
+    "filters": {
+      "court": "Supreme Court of India",
+      "decision_date_to": "2005-12-31"
+    },
+    "recall_at_5": 1.0,
+    "mrr_at_5": 1.0,
+    "retrieved_document_ids": [
+      "sc-7e4e483983b04ca5",
+      "sc-26aa2adfaf277f30",
+      "sc-2438a5933b0f5db1",
+      "sc-796c056cd27c4167",
+      "sc-20b8205f2493d30c"
+    ]
+  },
+  {
+    "method": "Sparse BM25",
+    "query_id": "Q03",
+    "question": "Can agreed damages be recovered where it is difficult to prove exact loss and the amount is a genuine pre-estimate?",
+    "filters": {
+      "court": "Supreme Court of India",
+      "decision_date_to": "2005-12-31"
+    },
+    "recall_at_5": 1.0,
+    "mrr_at_5": 1.0,
+    "retrieved_document_ids": [
+      "sc-2438a5933b0f5db1",
+      "sc-26aa2adfaf277f30",
+      "sc-7e4e483983b04ca5",
+      "sc-796c056cd27c4167",
+      "sc-20b8205f2493d30c"
+    ]
+  },
+  {
+    "method": "Sparse BM25",
+    "query_id": "Q04",
+    "question": "Does giving a no-dues certificate or accepting a final bill always prevent a contractor from raising a genuine further claim?",
+    "filters": {
+      "court": "Supreme Court of India"
+    },
+    "recall_at_5": 1.0,
+    "mrr_at_5": 1.0,
+    "retrieved_document_ids": [
+      "sc-efbf193a24e75f12",
+      "sc-ab2a746e4d3deaf9",
+      "sc-d49d61fc4803b680",
+      "sc-2438a5933b0f5db1",
+      "sc-8b9e5a05744ade23"
+    ]
+  },
+  {
+    "method": "Sparse BM25",
+    "query_id": "Q05",
+    "question": "When does a dispute arise for arbitration after a payment claim, and is mere failure to pay enough?",
+    "filters": {
+      "court": "Supreme Court of India",
+      "decision_date_to": "2005-12-31"
+    },
+    "recall_at_5": 1.0,
+    "mrr_at_5": 0.3333333333333333,
+    "retrieved_document_ids": [
+      "sc-2438a5933b0f5db1",
+      "sc-d49d61fc4803b680",
+      "sc-4c4284c9c3e39208",
+      "sc-f779aac6b4d00d4a",
+      "sc-71a194b827fe7b96"
+    ]
+  },
+  {
+    "method": "Sparse BM25",
+    "query_id": "Q06",
+    "question": "How does the judgment discuss refusing arbitration referral where the claims are ex facie time-barred?",
+    "filters": {
+      "court": "Supreme Court of India"
+    },
+    "recall_at_5": 1.0,
+    "mrr_at_5": 1.0,
+    "retrieved_document_ids": [
+      "sc-abaf0e20b5b849c1",
+      "sc-b054af6aaabcea54",
+      "sc-d49d61fc4803b680",
+      "sc-f779aac6b4d00d4a",
+      "sc-ab2a746e4d3deaf9"
+    ]
+  },
+  {
+    "method": "Sparse BM25",
+    "query_id": "Q07",
+    "question": "Does impossibility under Section 56 mean only physical or literal impossibility?",
+    "filters": {
+      "court": "Supreme Court of India",
+      "decision_date_to": "2005-12-31"
+    },
+    "recall_at_5": 1.0,
+    "mrr_at_5": 1.0,
+    "retrieved_document_ids": [
+      "sc-8fcec41b4f558d04",
+      "sc-03d72be4fab2889e",
+      "sc-e81b93f8b137786f",
+      "sc-d49d61fc4803b680",
+      "sc-af6eccb2791bee1c"
+    ]
+  },
+  {
+    "method": "Sparse BM25",
+    "query_id": "Q08",
+    "question": "What features distinguish an arbitration agreement from a different form of expert decision?",
+    "filters": {
+      "court": "Supreme Court of India",
+      "decision_date_to": "2005-12-31"
+    },
+    "recall_at_5": 1.0,
+    "mrr_at_5": 1.0,
+    "retrieved_document_ids": [
+      "sc-cda23a965265eca6",
+      "sc-f779aac6b4d00d4a",
+      "sc-6bad088d09bc41c0",
+      "sc-2438a5933b0f5db1",
+      "sc-4c4284c9c3e39208"
+    ]
+  },
+  {
+    "method": "Sparse BM25",
+    "query_id": "Q09",
+    "question": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+    "filters": {
+      "document_type": "statutory_extract"
+    },
+    "recall_at_5": 1.0,
+    "mrr_at_5": 1.0,
+    "retrieved_document_ids": [
+      "statute-contract-extract",
+      "statute-arbitration-extract",
+      "statute-limitation-extract"
+    ]
+  },
+  {
+    "method": "Sparse BM25",
+    "query_id": "Q10",
+    "question": "From the uploaded petition, find relevant law about a disputed full-and-final settlement, including material supporting and limiting further claims.",
+    "filters": {
+      "court": "Supreme Court of India"
+    },
+    "recall_at_5": 0.5,
+    "mrr_at_5": 0.5,
+    "retrieved_document_ids": [
+      "sc-d49d61fc4803b680",
+      "sc-ab2a746e4d3deaf9",
+      "sc-cda23a965265eca6",
+      "sc-abaf0e20b5b849c1",
+      "sc-71a194b827fe7b96"
+    ]
+  },
+  {
+    "method": "Dense",
+    "query_id": "Q01",
+    "question": "What limit does Section 74 place on compensation for a contractual penalty?",
+    "filters": {
+      "court": "Supreme Court of India",
+      "decision_date_to": "2005-12-31"
+    },
+    "recall_at_5": 0.0,
+    "mrr_at_5": 0.0,
+    "retrieved_document_ids": [
+      "sc-be066178a8837370",
+      "sc-992b890930eeaa89",
+      "sc-136cc12d6adecfe4",
+      "sc-1de9278f634d1c5c",
+      "sc-fa47e23a048822b7"
+    ]
+  },
+  {
+    "method": "Dense",
+    "query_id": "Q02",
+    "question": "When loss from a broken supply contract can be calculated, what evidence must the party claiming compensation provide?",
+    "filters": {
+      "court": "Supreme Court of India",
+      "decision_date_to": "2005-12-31"
+    },
+    "recall_at_5": 0.0,
+    "mrr_at_5": 0.0,
+    "retrieved_document_ids": [
+      "sc-be066178a8837370",
+      "sc-136cc12d6adecfe4",
+      "sc-381db82d6650ddac",
+      "sc-d49d61fc4803b680",
+      "sc-7835dd492dc29ea8"
+    ]
+  },
+  {
+    "method": "Dense",
+    "query_id": "Q03",
+    "question": "Can agreed damages be recovered where it is difficult to prove exact loss and the amount is a genuine pre-estimate?",
+    "filters": {
+      "court": "Supreme Court of India",
+      "decision_date_to": "2005-12-31"
+    },
+    "recall_at_5": 0.0,
+    "mrr_at_5": 0.0,
+    "retrieved_document_ids": [
+      "sc-be066178a8837370",
+      "sc-d49d61fc4803b680",
+      "sc-992b890930eeaa89",
+      "sc-d23901aaee6e01cd",
+      "sc-491652019c7805b9"
+    ]
+  },
+  {
+    "method": "Dense",
+    "query_id": "Q04",
+    "question": "Does giving a no-dues certificate or accepting a final bill always prevent a contractor from raising a genuine further claim?",
+    "filters": {
+      "court": "Supreme Court of India"
+    },
+    "recall_at_5": 0.0,
+    "mrr_at_5": 0.0,
+    "retrieved_document_ids": [
+      "sc-d49d61fc4803b680",
+      "sc-136cc12d6adecfe4",
+      "sc-c99fe723734e332b",
+      "sc-ab2a746e4d3deaf9",
+      "sc-cfcdca7344c4dff1"
+    ]
+  },
+  {
+    "method": "Dense",
+    "query_id": "Q05",
+    "question": "When does a dispute arise for arbitration after a payment claim, and is mere failure to pay enough?",
+    "filters": {
+      "court": "Supreme Court of India",
+      "decision_date_to": "2005-12-31"
+    },
+    "recall_at_5": 0.0,
+    "mrr_at_5": 0.0,
+    "retrieved_document_ids": [
+      "sc-be066178a8837370",
+      "sc-51146cb6f2d4a901",
+      "sc-136cc12d6adecfe4",
+      "sc-fa47e23a048822b7",
+      "sc-491652019c7805b9"
+    ]
+  },
+  {
+    "method": "Dense",
+    "query_id": "Q06",
+    "question": "How does the judgment discuss refusing arbitration referral where the claims are ex facie time-barred?",
+    "filters": {
+      "court": "Supreme Court of India"
+    },
+    "recall_at_5": 0.0,
+    "mrr_at_5": 0.0,
+    "retrieved_document_ids": [
+      "sc-fa47e23a048822b7",
+      "sc-be066178a8837370",
+      "sc-51146cb6f2d4a901",
+      "sc-52db978f071281c1",
+      "sc-491652019c7805b9"
+    ]
+  },
+  {
+    "method": "Dense",
+    "query_id": "Q07",
+    "question": "Does impossibility under Section 56 mean only physical or literal impossibility?",
+    "filters": {
+      "court": "Supreme Court of India",
+      "decision_date_to": "2005-12-31"
+    },
+    "recall_at_5": 0.0,
+    "mrr_at_5": 0.0,
+    "retrieved_document_ids": [
+      "sc-46177ea269acd6e5",
+      "sc-14016f7bd976de2b",
+      "sc-40a1fbc7a3ad7960",
+      "sc-992b890930eeaa89",
+      "sc-9542537a407d3e83"
+    ]
+  },
+  {
+    "method": "Dense",
+    "query_id": "Q08",
+    "question": "What features distinguish an arbitration agreement from a different form of expert decision?",
+    "filters": {
+      "court": "Supreme Court of India",
+      "decision_date_to": "2005-12-31"
+    },
+    "recall_at_5": 0.0,
+    "mrr_at_5": 0.0,
+    "retrieved_document_ids": [
+      "sc-be066178a8837370",
+      "sc-136cc12d6adecfe4",
+      "sc-491652019c7805b9",
+      "sc-fa47e23a048822b7",
+      "sc-d23901aaee6e01cd"
+    ]
+  },
+  {
+    "method": "Dense",
+    "query_id": "Q09",
+    "question": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+    "filters": {
+      "document_type": "statutory_extract"
+    },
+    "recall_at_5": 1.0,
+    "mrr_at_5": 0.5,
+    "retrieved_document_ids": [
+      "statute-arbitration-extract",
+      "statute-contract-extract",
+      "statute-limitation-extract"
+    ]
+  },
+  {
+    "method": "Dense",
+    "query_id": "Q10",
+    "question": "From the uploaded petition, find relevant law about a disputed full-and-final settlement, including material supporting and limiting further claims.",
+    "filters": {
+      "court": "Supreme Court of India"
+    },
+    "recall_at_5": 0.0,
+    "mrr_at_5": 0.0,
+    "retrieved_document_ids": [
+      "sc-906aa2ec9b8dc3e1",
+      "sc-dcdde7cdaf854a66",
+      "sc-cfcdca7344c4dff1",
+      "sc-136cc12d6adecfe4",
+      "sc-fa47e23a048822b7"
+    ]
+  },
+  {
+    "method": "Hybrid",
+    "query_id": "Q01",
+    "question": "What limit does Section 74 place on compensation for a contractual penalty?",
+    "filters": {
+      "court": "Supreme Court of India",
+      "decision_date_to": "2005-12-31"
+    },
+    "recall_at_5": 0.0,
+    "mrr_at_5": 0.0,
+    "retrieved_document_ids": [
+      "sc-1de9278f634d1c5c",
+      "sc-2438a5933b0f5db1",
+      "sc-da665960dda3434a",
+      "sc-e091b892fd595c25",
+      "sc-7e4e483983b04ca5"
+    ]
+  },
+  {
+    "method": "Hybrid",
+    "query_id": "Q02",
+    "question": "When loss from a broken supply contract can be calculated, what evidence must the party claiming compensation provide?",
+    "filters": {
+      "court": "Supreme Court of India",
+      "decision_date_to": "2005-12-31"
+    },
+    "recall_at_5": 0.0,
+    "mrr_at_5": 0.0,
+    "retrieved_document_ids": [
+      "sc-2438a5933b0f5db1",
+      "sc-d49d61fc4803b680",
+      "sc-649bcb272dd36a69",
+      "sc-20b8205f2493d30c",
+      "sc-71a194b827fe7b96"
+    ]
+  },
+  {
+    "method": "Hybrid",
+    "query_id": "Q03",
+    "question": "Can agreed damages be recovered where it is difficult to prove exact loss and the amount is a genuine pre-estimate?",
+    "filters": {
+      "court": "Supreme Court of India",
+      "decision_date_to": "2005-12-31"
+    },
+    "recall_at_5": 1.0,
+    "mrr_at_5": 1.0,
+    "retrieved_document_ids": [
+      "sc-2438a5933b0f5db1",
+      "sc-d49d61fc4803b680",
+      "sc-12cb93e0f0bcbd28",
+      "sc-0e96f9608e11acb1",
+      "sc-d23901aaee6e01cd"
+    ]
+  },
+  {
+    "method": "Hybrid",
+    "query_id": "Q04",
+    "question": "Does giving a no-dues certificate or accepting a final bill always prevent a contractor from raising a genuine further claim?",
+    "filters": {
+      "court": "Supreme Court of India"
+    },
+    "recall_at_5": 1.0,
+    "mrr_at_5": 0.2,
+    "retrieved_document_ids": [
+      "sc-d49d61fc4803b680",
+      "sc-ab2a746e4d3deaf9",
+      "sc-c99fe723734e332b",
+      "sc-d3ea0c802db5c7b7",
+      "sc-efbf193a24e75f12"
+    ]
+  },
+  {
+    "method": "Hybrid",
+    "query_id": "Q05",
+    "question": "When does a dispute arise for arbitration after a payment claim, and is mere failure to pay enough?",
+    "filters": {
+      "court": "Supreme Court of India",
+      "decision_date_to": "2005-12-31"
+    },
+    "recall_at_5": 0.0,
+    "mrr_at_5": 0.0,
+    "retrieved_document_ids": [
+      "sc-2438a5933b0f5db1",
+      "sc-52db978f071281c1",
+      "sc-d49d61fc4803b680",
+      "sc-c99fe723734e332b",
+      "sc-51146cb6f2d4a901"
+    ]
+  },
+  {
+    "method": "Hybrid",
+    "query_id": "Q06",
+    "question": "How does the judgment discuss refusing arbitration referral where the claims are ex facie time-barred?",
+    "filters": {
+      "court": "Supreme Court of India"
+    },
+    "recall_at_5": 0.0,
+    "mrr_at_5": 0.0,
+    "retrieved_document_ids": [
+      "sc-52db978f071281c1",
+      "sc-efbf193a24e75f12",
+      "sc-da665960dda3434a",
+      "sc-2438a5933b0f5db1",
+      "sc-51146cb6f2d4a901"
+    ]
+  },
+  {
+    "method": "Hybrid",
+    "query_id": "Q07",
+    "question": "Does impossibility under Section 56 mean only physical or literal impossibility?",
+    "filters": {
+      "court": "Supreme Court of India",
+      "decision_date_to": "2005-12-31"
+    },
+    "recall_at_5": 0.0,
+    "mrr_at_5": 0.0,
+    "retrieved_document_ids": [
+      "sc-d49d61fc4803b680",
+      "sc-46177ea269acd6e5",
+      "sc-40a1fbc7a3ad7960",
+      "sc-af6eccb2791bee1c",
+      "sc-71a194b827fe7b96"
+    ]
+  },
+  {
+    "method": "Hybrid",
+    "query_id": "Q08",
+    "question": "What features distinguish an arbitration agreement from a different form of expert decision?",
+    "filters": {
+      "court": "Supreme Court of India",
+      "decision_date_to": "2005-12-31"
+    },
+    "recall_at_5": 0.0,
+    "mrr_at_5": 0.0,
+    "retrieved_document_ids": [
+      "sc-2438a5933b0f5db1",
+      "sc-6bad088d09bc41c0",
+      "sc-52db978f071281c1",
+      "sc-d49d61fc4803b680",
+      "sc-dbf4fc5fb3102d53"
+    ]
+  },
+  {
+    "method": "Hybrid",
+    "query_id": "Q09",
+    "question": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+    "filters": {
+      "document_type": "statutory_extract"
+    },
+    "recall_at_5": 1.0,
+    "mrr_at_5": 1.0,
+    "retrieved_document_ids": [
+      "statute-contract-extract",
+      "statute-arbitration-extract",
+      "statute-limitation-extract"
+    ]
+  },
+  {
+    "method": "Hybrid",
+    "query_id": "Q10",
+    "question": "From the uploaded petition, find relevant law about a disputed full-and-final settlement, including material supporting and limiting further claims.",
+    "filters": {
+      "court": "Supreme Court of India"
+    },
+    "recall_at_5": 0.5,
+    "mrr_at_5": 0.25,
+    "retrieved_document_ids": [
+      "sc-2438a5933b0f5db1",
+      "sc-d49d61fc4803b680",
+      "sc-063a67367afddce7",
+      "sc-ab2a746e4d3deaf9",
+      "sc-2844eb1ef658b157"
+    ]
+  }
+]

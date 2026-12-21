@@ -1,0 +1,9 @@
+fastembed
+numpy
+Pillow
+rank-bm25
+networkx
+PyMuPDF
+pytesseract
+optimum[onnxruntime]
+transformers
