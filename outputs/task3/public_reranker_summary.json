@@ -1,0 +1,17 @@
+{
+  "Hybrid baseline": {
+    "Recall@5": 0.3,
+    "MRR@5": 0.175,
+    "evaluated_queries": 10
+  },
+  "Hybrid + full reranker": {
+    "Recall@5": 0.3,
+    "MRR@5": 0.2,
+    "evaluated_queries": 10
+  },
+  "Hybrid + no-bigram reranker": {
+    "Recall@5": 0.3,
+    "MRR@5": 0.2,
+    "evaluated_queries": 10
+  }
+}

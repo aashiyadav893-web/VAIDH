@@ -1,0 +1,14 @@
+[
+  {
+    "model": "reranker_full",
+    "validation_mrr_at_5": 1.0,
+    "training_pair_comparisons": 63,
+    "checkpoint": "C:\\Users\\Devansh Yadav\\OneDrive\\Desktop\\VAIDH\\outputs\\task3\\reranker_full.json"
+  },
+  {
+    "model": "reranker_no_bigram",
+    "validation_mrr_at_5": 1.0,
+    "training_pair_comparisons": 63,
+    "checkpoint": "C:\\Users\\Devansh Yadav\\OneDrive\\Desktop\\VAIDH\\outputs\\task3\\reranker_no_bigram.json"
+  }
+]

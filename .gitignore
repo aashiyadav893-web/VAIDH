@@ -27,3 +27,17 @@ outputs/dense_embeddings.pkl
 # Private client documents
 data/matters/
 data/private/
+@"
+
+# Task 3 generated passage datasets and backups
+data/task3/*passages.jsonl
+data/task3/*backup*
+data/task3/pair_review_questions_filled.csv
+
+# Detailed public evaluation output
+outputs/task3/public_reranker_details.json
+
+# Intermediate reranker checkpoints
+outputs/task3/reranker_full.json
+outputs/task3/reranker_no_bigram.json
+"@ | Add-Content .gitignore
