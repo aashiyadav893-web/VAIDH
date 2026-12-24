@@ -1,43 +1,31 @@
-
-# Python virtual environment
 .venv/
 venv/
 env/
-
-# Environment variables and secrets
 .env
 .env.*
 !.env.example
-
-# Python cache
 __pycache__/
 *.py[cod]
-
-# Jupyter
 .ipynb_checkpoints/
-
-# IDE
 .vscode/
-
-# Generated outputs and model cache
-outputs/dense_embeddings.pkl
 *.pth
 *.pt
-
-# Private client documents
+*.joblib
+outputs/dense_embeddings.pkl
+outputs/document_text/
+outputs/upload_registry.json
+outputs/document_versions.json
+outputs/task4/
+outputs/task5/
+data/uploads/
 data/matters/
 data/private/
-@"
-
-# Task 3 generated passage datasets and backups
 data/task3/*passages.jsonl
 data/task3/*backup*
 data/task3/pair_review_questions_filled.csv
-
-# Detailed public evaluation output
+app_backup.py
+modules/hybrid_retriever_before.py
+dev_pair_review.csv
 outputs/task3/public_reranker_details.json
-
-# Intermediate reranker checkpoints
 outputs/task3/reranker_full.json
 outputs/task3/reranker_no_bigram.json
-"@ | Add-Content .gitignore
